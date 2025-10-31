@@ -1,1 +1,2 @@
 # Forming-a-Magic-Square-
+This C# program calculates the minimum cost to convert a given 3x3 matrix into a magic square. The `formingMagicSquare` function defines all possible 3x3 magic squares (considering rotations and reflections), then computes the cost to change each element of the input matrix to match each magic square using the sum of absolute differences. It returns the smallest cost found. The `Main` method reads a 3x3 matrix from input, calls the function, and prints the minimum transformation cost.
